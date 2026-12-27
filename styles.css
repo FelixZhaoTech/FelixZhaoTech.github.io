@@ -1,0 +1,54 @@
+/* Elian Zhao | Research & Engineering — V1.0 */
+:root{--ink:#182e38;--muted:#57707b;--accent:#0c736e;--mist:#f2f7f5;--line:#dbe6e2;--night:#173541;}
+body{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);font-size:16px;line-height:1.65;background:#fbfcfb}
+.navbar{background:#fff!important;border-bottom:1px solid var(--line);padding-block:.65rem}
+.navbar-brand,.navbar .nav-link{color:var(--ink)!important;font-weight:600}
+.navbar .nav-link.active{color:var(--accent)!important}
+.navbar-brand{font-size:1.25rem;letter-spacing:-.04em}
+.navbar-nav .nav-link{font-size:.94rem}
+main.content{max-width:1180px;margin:auto;padding:2.5rem 2rem 4rem}
+h1,h2,h3{letter-spacing:-.035em;line-height:1.16;color:var(--ink)}
+h1{font-size:clamp(2.3rem,5vw,4rem);font-weight:650}
+h2{font-size:clamp(1.55rem,2.8vw,2.1rem);margin-top:3.1rem;border-bottom:0}
+h3{font-size:1.28rem;font-weight:650}
+p{margin-bottom:1rem}
+a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:3px}
+.eyebrow,.diagram-label{font-size:.73rem;letter-spacing:.14em;font-weight:750;color:var(--accent)}
+.hero{display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:3rem;padding:3rem 0 3.2rem;border-bottom:1px solid var(--line)}
+.hero h1{margin:.75rem 0 1.4rem}
+.hero-copy p:not(:first-child){max-width:42rem;font-size:1.1rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.6rem}
+.hero-actions p{margin:0;display:contents}
+.action-primary,.action-secondary{display:inline-block;padding:.75rem 1.15rem;border-radius:7px;font-weight:650;text-decoration:none}
+.action-primary{background:var(--accent);color:white;border:1px solid var(--accent)}
+.action-primary:hover{background:#07544e;color:white}
+.action-secondary{background:white;color:var(--ink);border:1px solid var(--line)}
+.action-secondary:hover{border-color:var(--accent)}
+.hero-graphic{background:radial-gradient(ellipse at 80% 4%,#245b65 0%,var(--night) 68%);color:#eaf7f4;border-radius:16px;padding:1.75rem;box-shadow:0 12px 38px #1b34351c}
+.hero-graphic p{margin:0}
+.hero-graphic .diagram-label{color:#a6e2d3}
+.field-flow{padding-top:1.2rem;display:flex;gap:.25rem;flex-direction:column}
+.flow-stage{padding:1rem;border-radius:8px;border:1px solid #6da6a3; background:#ffffff10;font-size:.88rem}
+.flow-stage strong{display:block;font-size:1.15rem;color:#f1fffa}
+.flow-stage.biological{background:#1d6d68;border-color:#75c1b3}
+.flow-arrow{color:#b5dfd6;text-align:center;font-size:1.25rem}
+.ai-loop{margin-top:1rem;border:1px dashed #a1d7c8;border-radius:8px;padding:.85rem;font-size:.85rem}
+.hero-graphic .figure-note{display:block;color:#b6d1cf;font-size:.71rem;margin-top:.8rem}
+.three-grid,.project-grid{display:grid;gap:1.1rem}
+.three-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.project-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.research-card,.project-card,.note-item{background:#fff;border:1px solid var(--line);border-radius:11px;padding:1.5rem}
+.research-card h3,.project-card h3{margin:.7rem 0 .8rem}
+.research-card p,.project-card p{font-size:.95rem}
+.feature-strip{display:grid;grid-template-columns:2fr 1fr;gap:2rem;align-items:center;padding:1.75rem 2rem;background:var(--mist);border-radius:12px}
+.feature-strip h3{margin-top:0}
+.feature-strip p:last-child{margin-bottom:0}
+.page-intro{max-width:800px;font-size:1.15rem;color:var(--muted);margin-bottom:2rem}
+.sequence{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.7rem;margin:1.7rem 0}
+.sequence>div{border-top:3px solid var(--accent);padding:1rem;background:var(--mist);border-radius:4px;font-size:.9rem}
+.sequence strong{display:block;color:var(--ink);font-size:1rem}
+.note-item{max-width:850px}
+.note-item h3{margin:.7rem 0}
+.nav-footer{border-top:1px solid var(--line);color:var(--muted);font-size:.85rem}
+@media(max-width:850px){main.content{padding:1.7rem 1rem 3rem}.hero{grid-template-columns:1fr;gap:1.6rem;padding:1.5rem 0 2rem}.three-grid,.project-grid,.feature-strip{grid-template-columns:1fr}.sequence{grid-template-columns:1fr 1fr}.hero-graphic{padding:1.25rem}}
+@media(max-width:440px){.sequence{grid-template-columns:1fr}.hero-actions{display:block}.hero-actions a{margin-bottom:.5rem;width:100%;text-align:center}}

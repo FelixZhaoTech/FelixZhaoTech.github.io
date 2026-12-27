@@ -1,0 +1,34 @@
+---
+title: "About"
+description: "Elian Zhao — biomedical engineering researcher and engineer."
+---
+
+::: {.page-intro}
+[ELIAN ZHAO]{.eyebrow}
+
+I am a biomedical engineering researcher and engineer with a background in flexible bioelectronics, neural interfaces, microfabrication and electrophysiology.
+:::
+
+## Background
+
+My doctoral research at Tsinghua University focuses on flexible neural interfaces, with particular interest in minimizing implantation injury and maintaining stable recordings in mechanically challenging brain regions. My undergraduate training in chemical engineering at Dalian University of Technology informs my interest in materials, fabrication and physical processes.
+
+My broader scientific ambition is to connect controllable physical fields with biology, using rigorous measurement and computation to understand underlying mechanisms and design better experimental tools.
+
+## Technical interests
+
+- Flexible and implantable bioelectronics
+- MEMS fabrication and thin-film materials
+- Neural recording and stimulation interfaces
+- Mechanical design and experimental systems integration
+- Physical-field interactions with biological tissues
+- AI-assisted signal analysis, modeling and experimental design
+
+## Working principles
+
+- Start with a well-defined physical or biological question.
+- Make engineering constraints and assumptions explicit.
+- Distinguish experimental findings from hypotheses.
+- Build tools that others can understand, evaluate and improve.
+
+[Research agenda →](research.qmd) · [Engineering work →](engineering.qmd)

@@ -1,0 +1,109 @@
+---
+title: "Elian Zhao"
+title-block-style: none
+description: "Research and engineering at the intersection of physical fields, biology and artificial intelligence."
+---
+
+::: {.hero}
+::: {.hero-copy}
+[RESEARCH & ENGINEERING]{.eyebrow}
+
+# Understanding biology through controllable physical fields
+
+I'm **Elian Zhao**, a biomedical engineering researcher and engineer working at the intersection of neural interfaces, physical-field–biology interactions, and artificial intelligence.
+
+My long-term focus is to understand how physical energy interacts with living systems, and to make that knowledge usable through precise measurement, reproducible engineering, and intelligent control.
+
+::: {.hero-actions}
+[Explore my research](research.qmd){.action-primary}
+[View engineering work](engineering.qmd){.action-secondary}
+:::
+:::
+
+::: {.hero-graphic}
+[THE RESEARCH FRAMEWORK]{.diagram-label}
+
+::: {.field-flow}
+::: {.flow-stage}
+**Physical fields**
+
+Electrical · acoustic · mechanical · magnetic
+:::
+::: {.flow-arrow}
+↓
+:::
+::: {.flow-stage .biological}
+**Living systems**
+
+Cells · neural circuits · tissues
+:::
+::: {.flow-arrow}
+↓
+:::
+::: {.flow-stage}
+**Measurement**
+
+Electrophysiology · cellular responses · physiology
+:::
+:::
+
+::: {.ai-loop}
+**AI & computational models** · interpretation, prediction, optimization ↺
+:::
+
+[Conceptual framework, not experimental data.]{.figure-note}
+:::
+:::
+
+## Research directions
+
+::: {.three-grid}
+::: {.research-card}
+[01 / PHYSICAL BIOLOGY]{.eyebrow}
+
+### Physical fields & living systems
+
+Investigating how controlled physical inputs alter cellular responses, neural activity and tissue physiology.
+
+[Explore the research agenda →](research.qmd#physical-fields-and-biology)
+:::
+::: {.research-card}
+[02 / NEURAL ENGINEERING]{.eyebrow}
+
+### Interfaces & instrumentation
+
+Designing flexible neural interfaces, microfabricated devices and reliable electrophysiology systems.
+
+[Explore engineering →](engineering.qmd)
+:::
+::: {.research-card}
+[03 / COMPUTATION]{.eyebrow}
+
+### AI for understanding & control
+
+Connecting multimodal measurements with interpretable models and closed-loop decision-making.
+
+[Explore computational direction →](research.qmd#ai-as-a-research-tool)
+:::
+:::
+
+## From research questions to working systems
+
+::: {.feature-strip}
+::: {}
+### Engineering as a way to test ideas
+
+My doctoral research on flexible neural electrodes connects low-damage implantation, mechanical stability and chronic neural recordings. It forms the practical foundation for my broader interest in how physical interventions can be measured and understood.
+:::
+::: {}
+[Learn about my background →](about.qmd)
+
+[Read research notes →](notes.qmd)
+:::
+:::
+
+## Connect
+
+I welcome scientific and engineering exchanges around bioelectronic interfaces, physical-field interactions, and AI-enabled experimental science.
+
+[Collaboration and professional profile →](connect.qmd)

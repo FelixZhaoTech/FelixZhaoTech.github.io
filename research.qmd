@@ -1,0 +1,76 @@
+---
+title: "Research"
+description: "A research agenda for understanding and controlling physical-field interactions with biology."
+---
+
+::: {.page-intro}
+[RESEARCH AGENDA]{.eyebrow}
+
+The central question is how controllable physical inputs interact with living systems, and how those interactions can be measured, modeled, and eventually used to guide precise interventions.
+:::
+
+## Physical fields and biology
+
+My interests extend beyond the nervous system to neural and non-neural cells. Electrical, acoustic, mechanical and magnetic fields provide different ways to perturb a biological system. Understanding the causal mechanisms requires separating the applied stimulus from cellular sensing, downstream signaling and organism-level effects.
+
+::: {.sequence}
+::: {}
+**Physical input**
+
+Spatial distribution, dose, waveform and coupling
+:::
+::: {}
+**Cellular sensing**
+
+Mechanosensitive or other responsive structures
+:::
+::: {}
+**Response**
+
+Signaling, excitability, secretion and tissue dynamics
+:::
+::: {}
+**Outcome**
+
+System physiology and functional changes
+:::
+:::
+
+## Ultrasound-mediated physical pharmacology
+
+One exploratory research direction is ultrasound-mediated physical pharmacology: investigating whether spatially and temporally controlled acoustic inputs can modulate biological function via neural pathways or cellular processes. The term describes a research hypothesis and agenda, not an established clinical efficacy claim.
+
+::: {.three-grid}
+::: {.research-card}
+### Neural
+
+Physical modulation of peripheral and central neural circuits, with electrophysiological readouts.
+:::
+::: {.research-card}
+### Endocrine
+
+Exploring physical-field effects on secretion by metabolic and endocrine cell populations.
+:::
+::: {.research-card}
+### Mechanoimmune
+
+Investigating how mechanically sensitive immune cells and their secreted factors may contribute to downstream responses.
+:::
+:::
+
+The conceptual distinction between neural controllers and cellular effectors helps organize hypotheses about interactions between nervous, immune and endocrine systems.
+
+## AI as a research tool
+
+AI is valuable when it is coupled to reliable experiments and explicit physical assumptions, rather than used as a substitute for mechanistic evidence.
+
+- **Representation:** Extract interpretable features from electrophysiology, imaging and behavioral measurements.
+- **Modeling:** Relate physical input parameters to biological responses while accounting for confounders and uncertainty.
+- **Experiment design:** Prioritize informative stimulus conditions and seek efficient parameter exploration.
+- **Closed-loop systems:** Use measured responses to update stimulation strategies within experimentally validated constraints.
+
+## What I bring to the agenda
+
+My current practical foundation is in neuroengineering and flexible bioelectronics: device design, microfabrication, mechanical characterization, implantation tools, electrophysiology and electrical testing. The broader physical-field and AI directions are an evolving scientific agenda, not a claim that all proposed mechanisms have already been validated.
+
+[See engineering domains →](engineering.qmd)

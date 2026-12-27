@@ -1,0 +1,23 @@
+---
+title: "Connect"
+description: "Scientific exchange and engineering collaboration."
+---
+
+::: {.page-intro}
+[CONNECT]{.eyebrow}
+
+I welcome conversations with researchers and engineers interested in controllable physical fields, bioelectronics, neural technologies, and AI-enabled scientific discovery.
+:::
+
+## Areas for exchange
+
+- Research on cell and tissue responses to physical inputs
+- Neural interfaces, microfabrication and experimental instrumentation
+- Multimodal biological measurements and modeling
+- Engineering collaboration on validated, reproducible experimental systems
+
+## Professional profile
+
+My personal website is intended to serve as the canonical home for research perspectives and engineering case studies. LinkedIn is intended for professional networking and sharing concise updates that connect back to this website.
+
+Verified profile and contact links will be added here when available.

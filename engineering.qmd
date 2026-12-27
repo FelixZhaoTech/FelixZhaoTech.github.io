@@ -1,0 +1,55 @@
+---
+title: "Engineering"
+description: "Neural interfaces, microfabrication, instrumentation and experimental systems."
+---
+
+::: {.page-intro}
+[ENGINEERING PORTFOLIO]{.eyebrow}
+
+From device geometry and fabrication to instrumentation and biological measurements, I focus on engineering systems that permit meaningful scientific experiments.
+:::
+
+::: {.project-grid}
+::: {.project-card}
+[DOCTORAL RESEARCH]{.eyebrow}
+
+### MILD flexible neural electrodes
+
+Flexible implantable neural interfaces designed to balance low implantation injury and mechanical stability for chronic recordings. My doctoral research addresses device mechanics, implantation and long-term neural signal quality.
+
+**Domains:** flexible electronics · neural interfaces · electrophysiology · mechanics
+:::
+::: {.project-card}
+[ENGINEERING PRACTICE]{.eyebrow}
+
+### Micro- and nanofabrication
+
+Thin-film flexible-device processes involving polymer substrates and insulation, lithography, thin-film deposition, etching and pattern transfer.
+
+**Domains:** MEMS · thin films · lithography · process integration
+:::
+::: {.project-card}
+[ENGINEERING PRACTICE]{.eyebrow}
+
+### Electrophysiology & stimulation instrumentation
+
+System-level interests in signal acquisition, electrode characterization, stimulus measurement and interface design, including ways to reduce noise and improve reproducibility.
+
+**Domains:** EIS · neural recording · signal acquisition · electrical testing
+:::
+::: {.project-card}
+[ENGINEERING PRACTICE]{.eyebrow}
+
+### Experimental tooling & integration
+
+Practical mechanical and electrical tools for neural experiments, including device handling, fixtures, interconnects and modular setup design.
+
+**Domains:** mechanical design · PCB/FPC interconnection · prototyping · instrumentation
+:::
+:::
+
+## How I document engineering work
+
+I aim to publish project case studies with clear problem statements, design constraints, decisions, validation evidence and limitations. Public case studies will be added as materials are cleared for release; this page does not disclose internal designs, proprietary process recipes, or unpublished experimental results.
+
+[Read the research agenda →](research.qmd)

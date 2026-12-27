@@ -1,0 +1,20 @@
+---
+title: "Notes"
+description: "Research perspectives and engineering notes."
+---
+
+::: {.page-intro}
+[RESEARCH NOTES]{.eyebrow}
+
+A space to develop ideas, record engineering lessons, and connect findings across physical biology, neurotechnology and AI.
+:::
+
+::: {.note-item}
+[RESEARCH PERSPECTIVE · 2026-12-27]{.eyebrow}
+
+### [From physical fields to biological function](notes/physical-field-biology.qmd)
+
+A framework for thinking about controllable physical inputs, cellular sensing, biological outputs and AI-assisted experimental design.
+:::
+
+Future notes will distinguish published findings, engineering interpretations and open hypotheses.

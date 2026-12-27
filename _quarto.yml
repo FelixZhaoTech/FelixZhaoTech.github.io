@@ -1,0 +1,47 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - index.qmd
+    - research.qmd
+    - engineering.qmd
+    - notes.qmd
+    - about.qmd
+    - connect.qmd
+    - notes/physical-field-biology.qmd
+
+website:
+  title: "Elian Zhao"
+  description: "Research and engineering at the intersection of controllable physical fields, biological systems and AI."
+  search: true
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: research.qmd
+        text: Research
+      - href: engineering.qmd
+        text: Engineering
+      - href: notes.qmd
+        text: Notes
+      - href: about.qmd
+        text: About
+    right:
+      - href: connect.qmd
+        text: Connect
+  page-footer:
+    left: "© 2026 Elian Zhao"
+    right: "Personal research & engineering • V1.0"
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: false
+    page-layout: full
+    lang: en
+    smooth-scroll: true
+    anchor-sections: false
+    code-copy: true
+execute:
+  freeze: auto
