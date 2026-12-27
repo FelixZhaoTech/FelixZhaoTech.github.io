@@ -1,0 +1,8 @@
+/_site/
+/.quarto/
+/_freeze/
+/.Rproj.user/
+.DS_Store
+Thumbs.db
+/private/
+*.local
