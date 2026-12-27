@@ -1,0 +1,27 @@
+---
+title: "From physical fields to biological function"
+description: "A conceptual research framework for physical biology and AI-assisted experimentation."
+date: 2026-12-27
+author: "Elian Zhao"
+toc: true
+---
+
+A central motivation of my research is the idea that controllable physical inputs offer a path to perturb living systems in ways that can be designed, measured and modeled.
+
+## Start with the physical input
+
+An applied field is not just a setting on a device. Its spatial distribution, temporal profile, coupling to the sample and local energy deposition determine what biological structures actually experience. An experiment must describe these conditions before interpreting a biological outcome.
+
+## Distinguish sensing from response
+
+A cell or neural circuit can sense a physical perturbation and transform it into electrical, biochemical or mechanical responses. A measured change in activity or secretion is evidence of a response, but does not by itself identify the causal sensor, pathway or clinical relevance.
+
+## Connect measurement to modeling
+
+Electrophysiology, imaging and physiological observations may jointly constrain models of the underlying response. AI-assisted analysis can help uncover patterns and prioritize experiments, but models need validation against independent observations and appropriately controlled interventions.
+
+## Toward closed-loop experimentation
+
+The long-term engineering goal is an iterative loop: specify a physical intervention, observe its effects, update the model, and select the next informative condition. This may be useful for exploring field–biology interactions before pursuing any translational application.
+
+This is a conceptual research perspective, not an experimental report. Specific mechanisms and applications require separate evidence.
