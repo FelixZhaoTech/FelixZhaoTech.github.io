@@ -1,5 +1,5 @@
 ---
-title: "Elian Zhao"
+title: "Felix Zhao"
 title-block-style: none
 description: "Research and engineering at the intersection of physical fields, biology and artificial intelligence."
 ---
@@ -10,7 +10,7 @@ description: "Research and engineering at the intersection of physical fields, b
 
 # Understanding biology through controllable physical fields
 
-I'm **Elian Zhao**, a biomedical engineering researcher and engineer working at the intersection of neural interfaces, physical-field–biology interactions, and artificial intelligence.
+I'm **Felix Zhao**, a biomedical engineering researcher and engineer working at the intersection of neural interfaces, physical-field–biology interactions, and artificial intelligence.
 
 My long-term focus is to understand how physical energy interacts with living systems, and to make that knowledge usable through precise measurement, reproducible engineering, and intelligent control.
 

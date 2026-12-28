@@ -11,7 +11,8 @@ project:
     - notes/physical-field-biology.qmd
 
 website:
-  title: "Elian Zhao"
+  title: "Felix Zhao"
+  site-url: https://felixzhaotech.github.io/
   description: "Research and engineering at the intersection of controllable physical fields, biological systems and AI."
   search: true
   navbar:
@@ -30,7 +31,7 @@ website:
       - href: connect.qmd
         text: Connect
   page-footer:
-    left: "© 2026 Elian Zhao"
+    left: "© 2026 Felix Zhao"
     right: "Personal research & engineering • V1.0"
 
 format:

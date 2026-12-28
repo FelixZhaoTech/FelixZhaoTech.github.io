@@ -1,10 +1,10 @@
 ---
 title: "About"
-description: "Elian Zhao — biomedical engineering researcher and engineer."
+description: "Felix Zhao — biomedical engineering researcher and engineer."
 ---
 
 ::: {.page-intro}
-[ELIAN ZHAO]{.eyebrow}
+[FELIX ZHAO]{.eyebrow}
 
 I am a biomedical engineering researcher and engineer with a background in flexible bioelectronics, neural interfaces, microfabrication and electrophysiology.
 :::

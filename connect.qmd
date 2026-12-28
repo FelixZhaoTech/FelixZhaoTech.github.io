@@ -20,4 +20,7 @@ I welcome conversations with researchers and engineers interested in controllabl
 
 My personal website is intended to serve as the canonical home for research perspectives and engineering case studies. LinkedIn is intended for professional networking and sharing concise updates that connect back to this website.
 
-Verified profile and contact links will be added here when available.
+- [GitHub · Felix Zhao](https://github.com/FelixZhaoTech)
+- [Website source](https://github.com/FelixZhaoTech/FelixZhaoTech.github.io)
+
+Additional verified professional contact links will be added when available.

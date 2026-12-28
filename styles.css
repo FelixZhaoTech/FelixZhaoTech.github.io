@@ -1,4 +1,4 @@
-/* Elian Zhao | Research & Engineering — V1.0 */
+/* Felix Zhao | Research & Engineering — V1.0 */
 :root{--ink:#182e38;--muted:#57707b;--accent:#0c736e;--mist:#f2f7f5;--line:#dbe6e2;--night:#173541;}
 body{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);font-size:16px;line-height:1.65;background:#fbfcfb}
 .navbar{background:#fff!important;border-bottom:1px solid var(--line);padding-block:.65rem}
