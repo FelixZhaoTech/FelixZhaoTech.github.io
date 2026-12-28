@@ -2,7 +2,7 @@
 title: "From physical fields to biological function"
 description: "A conceptual research framework for physical biology and AI-assisted experimentation."
 date: 2026-12-27
-author: "Elian Zhao"
+author: "Felix Zhao"
 toc: true
 ---
 
